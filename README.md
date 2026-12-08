@@ -143,4 +143,12 @@ roles: [
 <p align="center"><em>En cas de doute, c'est le DNS.</em></p>
 
 
+
+## Notre équipe
+
+- Classe : SR4
+- Groupe : G1
+- Membres : Tino Franic, Fode DRAME, Soufiane ZOUGAGH, Nathan SANCHEZ
+
 ## j'ai valide le premier pull request de Fode 
+
