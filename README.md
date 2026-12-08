@@ -1,5 +1,7 @@
 # Git Legends
 
+Membres de l'équipe: Tino, Fodé , Soufiane, Nathan
+
 > **Chaque équipe mérite ses cartes légendaires.**
 
 ![Stack](https://img.shields.io/badge/HTML%20%7C%20CSS%20%7C%20JS-vanilla-F05639?style=flat-square)
