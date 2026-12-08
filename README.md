@@ -1,5 +1,7 @@
 # Git Legends
 
+Membres de l'équipe: Tino, Fodé , Soufiane, Nathan
+
 > **Chaque équipe mérite ses cartes légendaires.**
 
 ![Stack](https://img.shields.io/badge/HTML%20%7C%20CSS%20%7C%20JS-vanilla-F05639?style=flat-square)
@@ -141,8 +143,12 @@ roles: [
 <p align="center"><em>En cas de doute, c'est le DNS.</em></p>
 
 
+
 ## Notre équipe
 
 - Classe : SR4
 - Groupe : G1
 - Membres : Tino Franic, Fode DRAME, Soufiane ZOUGAGH, Nathan SANCHEZ
+
+## j'ai valide le premier pull request de Fode 
+
